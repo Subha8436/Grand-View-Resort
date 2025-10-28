@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand View Resort — Falakata | Visit Us & View Menu</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Enjoy warm hospitality, curated cuisine, and comfortable stays at Grand View Resort in Falakata. Book a table or explore our menu today. Call +91 9054 054284.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://your-domain.com"> <!-- Replace with actual domain -->
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com"> <!-- Replace with actual domain -->
+    <meta property="og:title" content="Grand View Resort — Falakata | Visit Us & View Menu">
+    <meta property="og:description" content="Enjoy warm hospitality, curated cuisine, and comfortable stays at Grand View Resort in Falakata.">
+    <meta property="og:image" content="https://placehold.co/1200x630/2E4B3E/FBF8F3?text=Grand+View+Resort">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://your-domain.com"> <!-- Replace with actual domain -->
+    <meta property="twitter:title" content="Grand View Resort — Falakata | Visit Us & View Menu">
+    <meta property="twitter:description" content="Enjoy warm hospitality, curated cuisine, and comfortable stays at Grand View Resort in Falakata.">
+    <meta property="twitter:image" content="https://placehold.co/1200x630/2E4B3E/FBF8F3?text=Grand+View+Resort">
+    
+    <!-- Favicon (Emoji for placeholder) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏨</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- 
+      *************************************************
+      * NEW "WARM & EARTHY" THEME
+      *************************************************
+    -->
+    
+    <!-- 1. This script loads the Tailwind CSS library -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 2. This script configures Tailwind with your NEW custom theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#2E4B3E',   // Deep Forest Green
+                        'secondary': '#D98C60', // Soft Terracotta
+                        'accent': '#F7C948',    // Gold
+                        'neutral': '#FBF8F3',   // Warm Parchment
+                        'dark': '#3C322F',      // Deep Warm Brown
+                    },
+                    fontFamily: {
+                        'display': ['"Playfair Display"', 'serif'],
+                        'body': ['"Inter"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right, rgba(46, 75, 62, 0.8), rgba(46, 75, 62, 0.1)), url('https://placehold.co/1920x1080/556B2F/FBF8F3?text=Elegant+Table+Setting')",
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles (for components Tailwind doesn't easily handle) -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #3C322F; /* New dark text color */
+            background-color: #FBF8F3; /* New neutral bg */
+            font-size: 18px; /* Base font size */
+        }
+        .btn {
+            @apply inline-block px-6 py-3 rounded-lg font-medium text-center transition-all duration-300 shadow-md;
+        }
+        .btn-primary {
+            @apply bg-primary text-white hover:bg-primary/90 shadow-primary/20;
+        }
+        .btn-secondary {
+            @apply bg-secondary text-white hover:bg-secondary/90 shadow-secondary/20;
+        }
+        .btn-accent {
+            @apply bg-accent text-dark hover:bg-accent/90 shadow-accent/20;
+        }
+        .btn-outline {
+            @apply bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white;
+        }
+        .form-input {
+            @apply w-full px-4 py-3 rounded-md border border-dark/20 bg-white focus:outline-none focus:ring-2 focus:ring-primary/50;
+        }
+        .form-label {
+            @apply block text-sm font-medium text-dark/70 mb-1;
+        }
+        
+        /* Sticky Header Logic */
+        .header-sticky {
+            @apply fixed bg-neutral/95 backdrop-blur-sm shadow-lg animate-slide-down;
+        }
+        @keyframes slide-down {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(0); }
+        }
+        
+        /* Gallery */
+        .gallery-item {
+            @apply relative overflow-hidden rounded-lg shadow-lg cursor-pointer;
+        }
+        .gallery-item img {
+            @apply w-full h-full object-cover transition-transform duration-500 ease-in-out;
+        }
+        .gallery-item:hover img {
+            @apply transform scale-110;
+        }
+        
+        /* FAQ Accordion */
+        .accordion-content {
+            @apply max-h-0 overflow-hidden transition-all duration-500 ease-in-out;
+        }
+        .accordion-content.open {
+            @apply max-h-screen; /* Use a large value */
+        }
+        .accordion-icon {
+            @apply transition-transform duration-300;
+        }
+        .accordion-icon.open {
+            @apply rotate-180;
+        }
+    </style>
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Grand View Resort",
+      "image": "https://placehold.co/1200x630/2E4B3E/FBF8F3?text=Grand+View+Resort",
+      "telephone": "+91 9054 054284",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Madari Road, Falakata",
+        "addressLocality": "Falakata",
+        "addressRegion": "West Bengal",
+        "postalCode": "735211",
+        "addressCountry": "IN"
+      },
+      "url": "https://your-domain.com", <!-- Replace with actual domain -->
+      "priceRange": "₹₹",
+      "openingHours": [
+        "Mo-Su 07:00-23:00"
+      ],
+      "sameAs": [] /* Add social media links here */
+    }
+    </script>
+</head>
+<body class="font-body bg-neutral text-dark">
+
+    <!-- Screen Reader Only -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:p-4 focus:bg-accent focus:text-dark">
+        Skip to main content
+    </a>
+
+    <!-- 1. Sticky Header -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold font-display text-primary">
+                <span class="text-accent">G</span>rand <span class="text-accent">V</span>iew
+            </a>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#about" class="text-dark/80 hover:text-primary">About</a>
+                <a href="#rooms" class="text-dark/80 hover:text-primary">Rooms</a>
+                <a href="#menu" class="text-dark/80 hover:text-primary">Menu</a>
+                <a href="#gallery" class="text-dark/80 hover:text-primary">Gallery</a>
+                <a href="#contact" class="text-dark/80 hover:text-primary">Contact</a>
+                <a href="tel:+919054054284" class="text-dark/80 hover:text-primary flex items-center space-x-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C6.477 18 2 13.523 2 8V3z" />
+                    </svg>
+                    <span>+91 9054 054284</span>
+                </a>
+                <button class="open-modal-btn btn btn-primary">Book Now</button>
+            </div>
+            
+            <!-- Mobile Nav Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-primary" aria-label="Open menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-xl">
+            <a href="#about" class="block px-6 py-3 text-lg text-dark/80 hover:bg-neutral">About</a>
+            <a href="#rooms" class="block px-6 py-3 text-lg text-dark/80 hover:bg-neutral">Rooms</a>
+            <a href="#menu" class="block px-6 py-3 text-lg text-dark/80 hover:bg-neutral">Menu</a>
+            <a href="#gallery" class="block px-6 py-3 text-lg text-dark/80 hover:bg-neutral">Gallery</a>
+            <a href="#contact" class="block px-6 py-3 text-lg text-dark/88 hover:bg-neutral">Contact</a>
+            <a href="tel:+919054054284" class="block px-6 py-3 text-lg text-dark/80 hover:bg-neutral">+91 9054 054284</a>
+            <div class="p-4">
+                <button class="open-modal-btn btn btn-primary w-full">Book Now</button>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        <!-- 1. Hero Section -->
+        <section class="relative h-[90vh] min-h-[600px] bg-hero-pattern bg-cover bg-center flex items-center">
+            <div class="container mx-auto px-4 z-10">
+                <div class="max-w-xl text-left text-white">
+                    <h1 class="font-display text-7xl md:text-8xl font-black text-white">
+                        Grand
+                    </h1>
+                    <p class="font-display text-4xl md:text-5xl font-bold text-white -mt-2">
+                        View Resort
+                    </p>
+                    <p class="text-xl md:text-2xl mt-4 text-neutral/90">
+                        Resort · Cuisine · Convenience
+                    </p>
+                    
+                    <!-- CTAs -->
+                    <div class="mt-10 flex flex-wrap gap-4 items-center">
+                        <button class="open-modal-btn btn btn-accent text-lg">
+                            Visit Us
+                        </button>
+                        <a href="#menu" class="btn bg-white/20 backdrop-blur-sm text-white hover:bg-white/30 text-lg">
+                            View Menu
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Contact Chips -->
+                    <div class="mt-10 flex flex-wrap gap-4 text-sm">
+                        <a href="tel:+919054054284" class="bg-white/10 backdrop-blur-sm text-white py-2 px-4 rounded-full flex items-center space-x-2 hover:bg-white/20 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C6.477 18 2 13.523 2 8V3z" /></svg>
+                            <span>Phone</span>
+                        </a>
+                        <a href="https://wa.me/919054054284" target="_blank" class="bg-white/10 backdrop-blur-sm text-white py-2 px-4 rounded-full flex items-center space-x-2 hover:bg-white/20 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.595 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.1-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.05-.087-.182-.133-.38-.232"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://maps.app.goo.gl/HwXHhssBeN3WTDwc9" target="_blank" class="bg-white/10 backdrop-blur-sm text-white py-2 px-4 rounded-full flex items-center space-x-2 hover:bg-white/20 transition-all">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                    </svg>
+                            <span>Get Directions</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 3. About / Why Grand View -->
+        <section id="about" class="py-16 md:py-24 bg-neutral">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-6">
+                            Warm Hospitality, Crafted Cuisine
+                        </h2>
+                        <p class="text-lg text-dark/80 mb-6 leading-relaxed">
+                            Nestled in Falakata, Grand View Resort combines warm hospitality with carefully crafted cuisine — perfect for travelers and locals alike. 
+                        </p>
+                        <p class="text-lg text-dark/80 mb-8 leading-relaxed">
+                            Whether you're seeking a comfortable stay, a memorable meal, or a venue for your special event, our team is dedicated to making your experience exceptional.
+                        </p>
+                        <button class="open-modal-btn btn btn-primary">
+                            Inquire About Stays
+                        </button>
+                    </div>
+                    <div class="space-y-6">
+                        <!-- Feature 1 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-primary">Boutique Resort</h3>
+                                <p class="text-dark/70 mt-1">Comfortable and refined rooms for a relaxing getaway or business trip.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-primary">Fresh Cuisine</h3>
+                                <p class="text-dark/70 mt-1">Our chefs use locally-sourced ingredients to create memorable dishes daily.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-secondary/10 text-secondary rounded-full flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-primary">Convenient Location</h3>
+                                <p class="text-dark/70 mt-1">Easily accessible on Madari Road, we're your perfect stop in Falakata.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. Rooms & Dining Highlights -->
+        <section id="rooms" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-12 text-center">
+                    Stay & Dine With Us
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1: Room -->
+                    <div class="bg-neutral rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/2E4B3E/FBF8F3?text=Deluxe+Room" alt="Deluxe Room" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold font-display text-primary mb-2">Deluxe Room</h3>
+                            <p class="text-dark/70 mb-4">Spacious, modern, and perfect for relaxation. All amenities included.</p>
+                            <button class="open-modal-btn btn btn-secondary w-full">Inquire Now</button>
+                        </div>
+                    </div>
+                    <!-- Card 2: Food -->
+                    <div class="bg-neutral rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/F7C948/3C322F?text=Chef's+Signature+Dish" alt="Chef's Signature Dish" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold font-display text-primary mb-2">Signature Dining</h3>
+                            <p class="text-dark/70 mb-4">Explore our chef's specialties, from local flavors to continental classics.</p>
+                            <a href="#menu" class="btn btn-secondary w-full">View Menu</a>
+                        </div>
+                    </div>
+                    <!-- Card 3: Room -->
+                    <div class="bg-neutral rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/D98C60/FBF8F3?text=Standard+Room" alt="Standard Room" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold font-display text-primary mb-2">Standard Room</h3>
+                            <p class="text-dark/70 mb-4">Cozy, comfortable, and ideal for solo travelers or couples.</p>
+                            <button class="open-modal-btn btn btn-secondary w-full">Inquire Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 5. Menu Teaser -->
+        <section id="menu" class="py-16 md:py-24 bg-neutral">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-6">
+                        A Taste of Grand View
+                    </h2>
+                    <p class="text-lg text-dark/80 mb-12">
+                        Here's a small selection from our kitchen, crafted with the freshest ingredients.
+                    </p>
+                </div>
+                
+                <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-xl">
+                    <!-- Starters -->
+                    <div>
+                        <h3 class="text-3xl font-bold mb-6 border-b-2 border-accent pb-2">Starters</h3>
+                        <ul class="space-y-4">
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Crispy Chilli Baby Corn</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹250</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Crispy Chilli Baby Corn" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Chicken 65</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹320</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Chicken 65" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Tandoori Platter (Veg)</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹480</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Vegetable Tandoori Platter" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Mains -->
+                    <div class="mt-10">
+                        <h3 class="text-3xl font-bold mb-6 border-b-2 border-accent pb-2">Main Course</h3>
+                        <ul class="space-y-4">
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Mutton Rogan Josh</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹550</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Mutton Rogan Josh" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Paneer Butter Masala</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹380</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Paneer Butter Masala" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-lg font-medium">Dal Makhani</span>
+                                <span class="flex-grow border-b border-dashed border-dark/20 mx-2"></span>
+                                <span class="text-lg font-bold text-primary mr-2">₹300</span>
+                                <button class="open-menu-explainer-btn text-secondary hover:text-accent" data-item-name="Dal Makhani" title="Learn more">
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="#" class="btn btn-outline" onclick="event.preventDefault(); alert('Full Menu PDF Download (Link TBC)');">
+                        Download Full Menu (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 6. Gallery -->
+        <section id="gallery" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-12 text-center">
+                    Our Gallery
+                </h2>
+                <!-- Using a simple grid, replace with masonry JS if needed -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="gallery-item col-span-2 row-span-2">
+                        <img src="https://placehold.co/800x800/2E4B3E/FBF8F3?text=Hotel+Facade" alt="Hotel Facade" class="aspect-square">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x400/D98C60/FBF8F3?text=Food+Close-up" alt="Food Close-up" class="aspect-square">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x400/F7C948/3C322F?text=Dining+Ambiance" alt="Dining Ambiance" class="aspect-square">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x400/CCCCCC/3C322F?text=Deluxe+Room+Interior" alt="Deluxe Room Interior" class="aspect-square">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://placehold.co/400x400/2E4B3E/FBF8F3?text=Event+Setup" alt="Event Setup" class="aspect-square">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Reservation Section (CTA) -->
+        <!-- This is a CTA to open the modal, which is the high-priority booking section -->
+        <section id="booking" class="py-16 md:py-24 bg-primary text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold font-display mb-6">
+                    Reserve Your Table or Room
+                </h2>
+                <p class="text-lg text-neutral/80 max-w-2xl mx-auto mb-10">
+                    Reserve your table in seconds — instant confirmation via WhatsApp or email. For room inquiries, please fill out the form and our team will contact you.
+                </p>
+                <button class="open-modal-btn btn btn-accent text-lg py-4 px-10">
+                    Book Your Visit
+                </button>
+            </div>
+        </section>
+
+        <!-- 8. Map & Contact -->
+        <section id="contact" class="py-16 md:py-24 bg-neutral">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Map Embed -->
+                    <div>
+                        <h3 class="text-3xl font-bold font-display text-primary mb-6">Visit Us</h3>
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3575.452695537651!2d89.28855417608112!3d26.34407878438125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e44f51e97f9035%3A0xf695f87c8e663a89!2sGrand%20View%20Resort!5e0!3m2!1sen!2sin!4v1722830847115!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="rounded-lg shadow-lg"
+                            title="Google Map of Grand View Resort">
+                        </iframe>
+                        <button id="open-guide-modal-btn" class="mt-4 btn btn-secondary w-full">
+                            ✨ Discover What's Nearby
+                        </button>
+                    </div>
+                    
+                    <!-- Contact Details -->
+                    <div>
+                        <h3 class="text-3xl font-bold font-display text-primary mb-6">Contact Details</h3>
+                        <div class="space-y-4 text-lg text-dark/80">
+                            <p class="flex items-start space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                                <span>
+                                    <strong class="text-dark block">Address:</strong>
+                                    Madari Road, Falakata, West Bengal 735211
+                                </span>
+                            </p>
+                            <p class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+                                <span>
+                                    <strong class="text-dark">Phone:</strong>
+                                    <a href="tel:+919054054284" class="hover:text-primary">+91 9054 054284</a>
+                                </span>
+                            </p>
+                            <p class="flex items-center space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                                <span>
+                                    <strong class="text-dark">Email:</strong>
+                                    <a href="mailto:info@grandview.com" class="hover:text-primary">info@grandview.com</a> <!-- Placeholder -->
+                                </span>
+                            </p>
+                            <p class="flex items-start space-x-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary flex-shrink-0 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                <span>
+                                    <strong class="text-dark block">Opening Hours:</strong>
+                                    7:00 AM – 11:00 PM (Monday - Sunday)
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 9. Reviews & Testimonials -->
+        <section id="reviews" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-12 text-center">
+                    What Our Guests Say
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-neutral p-8 rounded-lg shadow-lg">
+                        <p class="text-dark/80 italic mb-6">"An absolute gem in Falakata! The food was exquisite, and the service was top-notch. We felt so welcome. Highly recommend the Mutton Rogan Josh."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/F7C948/3C322F?text=R" alt="Reviewer 1" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold text-primary">Rohan S.</p>
+                                <p class="text-sm text-dark/60">Local Guide</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-neutral p-8 rounded-lg shadow-lg">
+                        <p class="text-dark/80 italic mb-6">"We stayed for two nights and were impressed by the cleanliness and comfort of the rooms. The staff went above and beyond. A perfect, peaceful stay."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/D98C60/FBF8F3?text=P" alt="Reviewer 2" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold text-primary">Priya K.</p>
+                                <p class="text-sm text-dark/60">Visited from Kolkata</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-neutral p-8 rounded-lg shadow-lg">
+                        <p class="text-dark/80 italic mb-6">"The best tandoori platter I've had in a long time. The ambiance is lovely, and it's a great spot for family dinners. We will be back soon!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/2E4B3E/FBF8F3?text=A" alt="Reviewer 3" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-bold text-primary">Ankit G.</p>
+                                <p class="text-sm text-dark/60">Google Review</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 10. FAQ (Accordion) -->
+        <section id="faq" class="py-16 md:py-24 bg-neutral">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <h2 class="text-3xl md:text-4xl font-bold font-display text-primary mb-12 text-center">
+                    Frequently Asked Questions
+                </h2>
+                <div class="space-y-4">
+                    <!-- FAQ 1 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="accordion-toggle flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-xl font-medium text-primary">Is there parking available?</span>
+                            <svg class="accordion-icon h-6 w-6 text-primary flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p class="p-6 pt-0 text-dark/80">Yes, we have ample free parking available for all our guests, including space for larger vehicles and buses.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="accordion-toggle flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-xl font-medium text-primary">What is your restaurant booking policy?</span>
+                            <svg class="accordion-icon h-6 w-6 text-primary flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p class="p-6 pt-0 text-dark/80">We recommend booking in advance, especially for weekends or large groups. You can use our online form or call us directly. We hold tables for 15 minutes past the reservation time.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="accordion-toggle flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-xl font-medium text-primary">Are you kid-friendly?</span>
+                            <svg class="accordion-icon h-6 w-6 text-primary flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p class="p-6 pt-0 text-dark/80">Absolutely! We welcome families and have high chairs available. Our menu also includes several kid-friendly options. Please let us know if you have any special requests.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="bg-white rounded-lg shadow-md">
+                        <button class="accordion-toggle flex justify-between items-center w-full p-6 text-left">
+                            <span class="text-xl font-medium text-primary">What payment methods do you accept?</span>
+                            <svg class="accordion-icon h-6 w-6 text-primary flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <p class="p-6 pt-0 text-dark/80">We accept cash, all major credit and debit cards (Visa, MasterCard, RuPay), and UPI payments (Google Pay, PhonePe, Paytm, etc.).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- 11. Footer -->
+    <footer class="bg-primary text-neutral/80 pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Col 1: Brand & CTA -->
+                <div>
+                    <a href="#" class="text-2xl font-bold font-display text-white mb-4 block">
+                        <span class="text-accent">G</span>rand <span class="text-accent">V</span>iew <span class="text-white">Resort</span>
+                    </a>
+                    <p class="mb-6">Resort · Cuisine · Convenience</p>
+                    <button class="open-modal-btn btn btn-accent">
+                        Book Your Visit
+                    </button>
+                </div>
+                <!-- Col 2: Navigation -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#rooms" class="hover:text-white">Rooms</a></li>
+                        <li><a href="#menu" class="hover:text-white">Restaurant Menu</a></li>
+                        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+                        <li><a href="#faq" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Contact -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Contact Info</h4>
+                    <ul class="space-y-3">
+                        <li>Madari Road, Falakata, West Bengal 735211</li>
+                        <li><a href="tel:+919054054284" class="hover:text-white">+91 9054 054284</a></li>
+                        <li><a href="mailto:info@grandview.com" class="hover:text-white">info@grandview.com</a></li>
+                        <li>7:00 AM – 11:00 PM Daily</li>
+                    </ul>
+                </div>
+                <!-- Col 4: Social -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <!-- Add actual links -->
+                        <a href="#" aria-label="Facebook" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.703.01 5.556 0 5.829 0 8s.01 2.444.048 3.297c.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.556 15.99 5.829 16 8 16s2.444-.01 3.297-.048c.852-.04 1.433-.174 1.942-.372.526-.205.972-.478 1.417-.923.445-.444.719-.89.923-1.416.198-.51.333-1.09.372-1.942C15.99 10.444 16 10.171 16 8s-.01-2.444-.048-3.297c-.04-.852-.174-1.433-.372-1.942a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.09-.333-1.942-.372C10.444.01 10.171 0 8 0m0 1.442c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.282.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.282.11-.705.24-1.485.276-.843.038-1.096.047-3.232.047s-2.389-.009-3.232-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.598-.92c-.11-.281-.24-.705-.275-1.485-.038-.843-.047-1.096-.047-3.231s.009-2.389.047-3.232c.035-.78.166 1.204.275-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.281-.11.705-.24 1.485-.276.843-.038 1.096.047 3.232.047M8 3.882a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 6.772A2.663 2.663 0 1 1 8 5.324a2.663 2.663 0 0 1 0 5.33m4.57-6.855a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="container mx-auto px-4 text-center border-t border-white/10 pt-8 mt-12">
+                <p class="text-sm">
+                    &copy; <span id="current-year"></span> Grand View Resort. All Rights Reserved.
+                    <a href="#" class="ml-4 hover:text-white">Privacy Policy</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Floating Action Button (Mobile Only) -->
+    <button class="open-modal-btn md:hidden fixed bottom-6 right-6 z-30 btn btn-accent shadow-lg rounded-full p-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-dark" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M17.414 2.586a2 2 0 00-2.828 0L7 10.172V13h2.828l7.586-7.586a2 2 0 000-2.828z" />
+            <path fill-rule="evenodd" d="M2 6a2 2 0 012-2h4a1 1 0 010 2H4v10h10v-4a1 1 0 112 0v4a2 2 0 01-2 2H4a2 2 0 01-2-2V6z" clip-rule="evenodd" />
+        </svg>
+    </button>
+    
+    <!-- 7. Reservation Modal -->
+    <div id="reservation-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div id="modal-content" class="bg-white rounded-lg shadow-xl max-w-lg w-full transform scale-95 transition-all duration-300 relative overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center p-5 border-b border-dark/10">
+                <h3 class="text-2xl font-bold text-primary">Book Your Visit</h3>
+                <button id="close-modal-btn" class="text-dark/70 hover:text-dark" aria-label="Close modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body -->
+            <form id="reservation-form" class="p-6 max-h-[70vh] overflow-y-auto">
+                <div>
+                    <label for="name" class="form-label">Full Name*</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required>
+                </div>
+                <div class="mt-4">
+                    <label for="phone" class="form-label">Phone Number*</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="e.g., 9054054284" required>
+                </div>
+                <div class="mt-4">
+                    <label for="email" class="form-label">Email (Optional)</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+                    <div>
+                        <label for="date" class="form-label">Date*</label>
+                        <input type="date" id="date" name="date" class="form-input" required>
+                    </div>
+                    <div>
+                        <label for="time" class="form-label">Time*</label>
+                        <input type="time" id="time" name="time" class="form-input" required>
+                    </div>
+                    <div>
+                        <label for="guests" class="form-label">Guests*</label>
+                        <input type="number" id="guests" name="guests" class="form-input" min="1" placeholder="2" required>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <label for="request" class="form-label">Special Request (Optional)</label>
+                    <textarea id="request" name="request" rows="3" class="form-input" placeholder="e.g., Birthday celebration, room inquiry"></textarea>
+                </div>
+                <div class="mt-6">
+                    <button id="gemini-request-btn" type="button" class="mt-2 text-sm text-accent/90 hover:text-accent flex items-center space-x-1">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.8 1.132a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V5.5h-4V3.125a.5.5 0 01.141-.353L9.8 1.132zM3 6.5A1.5 1.5 0 014.5 5H6v2.5a.5.5 0 01-.141.354L4.21 9.5H3V6.5zm4 0V9.5h4V6.5H7zm5 0h1.5l-1.646 1.646a.5.5 0 01-.354.141H14V6.5zm-3 4V10h-4v.5h4zm4 0V10h1.5v2.146a.5.5 0 01-.146.354L14.207 14.5H13v-.5zm-8 0v.5h1.207l1.647-1.646A.5.5 0 018 10.5V10H7v.5zM3 10v4.5A1.5 1.5 0 004.5 16H6v-2.5a.5.5 0 01.141-.354L7.79 11.5H3v-.5zm4 5.5V13h4v2.5h-4zm5 0V11.5h1.207l1.647 1.646a.5.5 0 01.146.354V16h-1.5v-2.5h-1.207L13 14.707V15.5zm-3 2.368a.5.5 0 01.4 0l1.64 1.64a.5.5 0 01.141.353V20.5h-4v-1.139a.5.5 0 01.141-.353L9.8 17.868z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                        <span>✨ Help Me Write</span>
+                    </button>
+                </div>
+                <div class="mt-6">
+                    <button type="submit" class="btn btn-primary w-full text-lg py-3">Submit Reservation</button>
+                </div>
+            </form>
+            
+            <!-- Loading Spinner Overlay -->
+            <div id="modal-loading-overlay" class="absolute inset-0 bg-primary/80 backdrop-blur-sm flex items-center justify-center hidden">
+                <svg class="animate-spin h-8 w-8 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl max-w-md w-full text-center p-8 transform scale-95 transition-all duration-300">
+            <div class="w-16 h-16 bg-secondary/10 text-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-primary mb-2">Thank You!</h3>
+            <p class="text-lg text-dark/80 mb-6">Your reservation request has been sent. We will contact you shortly to confirm.</p>
+            <button id="close-confirm-modal-btn" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+    <!-- ✨ Menu Item Explainer Modal -->
+    <div id="menu-item-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div id="menu-item-modal-content" class="bg-white rounded-lg shadow-xl max-w-lg w-full transform scale-95 transition-all duration-300 relative overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center p-5 border-b border-dark/10">
+                <h3 id="menu-item-title" class="text-2xl font-bold text-primary">✨ Dish Details</h3>
+                <button id="close-menu-item-modal-btn" class="text-dark/70 hover:text-dark" aria-label="Close modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body -->
+            <div id="menu-item-body" class="p-6 max-h-[60vh] overflow-y-auto">
+                <!-- Loading State -->
+                <div id="menu-item-loading" class="flex flex-col items-center justify-center min-h-[150px]">
+                    <svg class="animate-spin h-8 w-8 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <p class="mt-4 text-dark/70">Crafting a description for you...</p>
+                </div>
+                <!-- Content will be injected here -->
+                <p id="menu-item-results" class="hidden text-dark/80 text-lg"></p>
+                <div id="menu-item-error" class="hidden text-red-600">
+                    <p>Sorry, we couldn't fetch details for this dish right now.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✨ Local Guide Modal -->
+    <div id="local-guide-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div id="guide-modal-content" class="bg-white rounded-lg shadow-xl max-w-lg w-full transform scale-95 transition-all duration-300 relative overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center p-5 border-b border-dark/10">
+                <h3 class="text-2xl font-bold text-primary">✨ Discover What's Nearby</h3>
+                <button id="close-guide-modal-btn" class="text-dark/70 hover:text-dark" aria-label="Close modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body -->
+            <div id="guide-content" class="p-6 max-h-[60vh] overflow-y-auto">
+                <!-- Loading State -->
+                <div id="guide-loading" class="flex flex-col items-center justify-center min-h-[200px]">
+                    <svg class="animate-spin h-8 w-8 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <p class="mt-4 text-dark/70">Finding local attractions for you...</p>
+                </div>
+                <!-- Content will be injected here -->
+                <div id="guide-results" class="hidden"></div>
+                <div id="guide-error" class="hidden text-red-600">
+                    <p>Sorry, we couldn't fetch local attractions at this time. Please try again later.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // --- Gemini API Configuration ---
+            const GEMINI_API_KEY = ""; // Leave empty, will be provided by runtime
+            const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${GEMINI_API_KEY}`;
+            const GOOGLE_SEARCH_TOOL = { "google_search": {} };
+
+            // --- Sticky Header ---
+            const header = document.getElementById('main-header');
+            let lastScrollY = window.scrollY;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 100) {
+                    if (window.scrollY < lastScrollY) {
+                        // Scrolling up
+                        header.classList.add('header-sticky', 'top-0');
+                    } else {
+                        // Scrolling down
+                        header.classList.remove('top-0');
+                    }
+                } else {
+                    header.classList.remove('header-sticky', 'top-0');
+                }
+                lastScrollY = window.scrollY;
+            });
+
+            // --- Mobile Menu ---
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // --- Reservation Modal ---
+            const modal = document.getElementById('reservation-modal');
+            const modalContent = document.getElementById('modal-content');
+            const openModalBtns = document.querySelectorAll('.open-modal-btn');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            const openModal = () => {
+                modal.classList.remove('opacity-0', 'pointer-events-none');
+                modalContent.classList.remove('scale-95');
+                // Set min date for date input
+                document.getElementById('date').min = new Date().toISOString().split("T")[0];
+            };
+            const closeModal = () => {
+                modalContent.classList.add('scale-95');
+                modal.classList.add('opacity-0', 'pointer-events-none');
+            };
+
+            openModalBtns.forEach(btn => btn.addEventListener('click', openModal));
+            closeModalBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+
+            // --- Confirmation Modal ---
+            const confirmationModal = document.getElementById('confirmation-modal');
+            const closeConfirmBtn = document.getElementById('close-confirm-modal-btn');
+            
+            const openConfirmModal = () => {
+                confirmationModal.classList.remove('opacity-0', 'pointer-events-none');
+                confirmationModal.querySelector('div').classList.remove('scale-95');
+            };
+            const closeConfirmModal = () => {
+                confirmationModal.querySelector('div').classList.add('scale-95');
+                confirmationModal.classList.add('opacity-0', 'pointer-events-none');
+            };
+            
+            if(closeConfirmBtn) {
+                closeConfirmBtn.addEventListener('click', closeConfirmModal);
+            } else {
+                console.error("Confirmation modal close button not found. Check your HTML.");
+            }
+
+            // --- ✨ Local Guide Modal ---
+            const localGuideModal = document.getElementById('local-guide-modal');
+            const guideModalContent = document.getElementById('guide-modal-content');
+            const openGuideBtn = document.getElementById('open-guide-modal-btn');
+            const closeGuideBtn = document.getElementById('close-guide-modal-btn');
+            const guideLoading = document.getElementById('guide-loading');
+            const guideResults = document.getElementById('guide-results');
+            const guideError = document.getElementById('guide-error');
+            let guideDataFetched = false; // Flag to prevent multiple API calls
+
+            const openLocalGuideModal = () => {
+                localGuideModal.classList.remove('opacity-0', 'pointer-events-none');
+                guideModalContent.classList.remove('scale-95');
+                
+                if (!guideDataFetched) {
+                    fetchLocalAttractions();
+                }
+            };
+            
+            const closeLocalGuideModal = () => {
+                guideModalContent.classList.add('scale-95');
+                localGuideModal.classList.add('opacity-0', 'pointer-events-none');
+            };
+
+            if(openGuideBtn) {
+                openGuideBtn.addEventListener('click', openLocalGuideModal);
+            }
+            if(closeGuideBtn) {
+                closeGuideBtn.addEventListener('click', closeLocalGuideModal);
+            }
+            if(localGuideModal) {
+                localGuideModal.addEventListener('click', (e) => {
+                    if (e.target === localGuideModal) {
+                        closeLocalGuideModal();
+                    }
+                });
+            }
+
+            // --- ✨ Menu Item Explainer Modal ---
+            const menuItemModal = document.getElementById('menu-item-modal');
+            const menuItemModalContent = document.getElementById('menu-item-modal-content');
+            const menuItemTitle = document.getElementById('menu-item-title');
+            const closeMenuItemModalBtn = document.getElementById('close-menu-item-modal-btn');
+            const menuItemLoading = document.getElementById('menu-item-loading');
+            const menuItemResults = document.getElementById('menu-item-results');
+            const menuItemError = document.getElementById('menu-item-error');
+            const openMenuExplainerBtns = document.querySelectorAll('.open-menu-explainer-btn');
+
+            const openMenuExplainerModal = (itemName) => {
+                menuItemTitle.textContent = `✨ ${itemName}`;
+                menuItemLoading.classList.remove('hidden');
+                menuItemResults.classList.add('hidden');
+                menuItemError.classList.add('hidden');
+
+                menuItemModal.classList.remove('opacity-0', 'pointer-events-none');
+                menuItemModalContent.classList.remove('scale-95');
+                
+                fetchMenuItemDescription(itemName);
+            };
+            
+            const closeMenuExplainerModal = () => {
+                menuItemModalContent.classList.add('scale-95');
+                menuItemModal.classList.add('opacity-0', 'pointer-events-none');
+            };
+
+            openMenuExplainerBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const itemName = btn.dataset.itemName;
+                    openMenuExplainerModal(itemName);
+                });
+            });
+
+            if(closeMenuItemModalBtn) {
+                closeMenuItemModalBtn.addEventListener('click', closeMenuExplainerModal);
+            }
+            if(menuItemModal) {
+                menuItemModal.addEventListener('click', (e) => {
+                    if (e.target === menuItemModal) {
+                        closeMenuExplainerModal();
+                    }
+                });
+            }
+
+            // --- Form Submission ---
+            const form = document.getElementById('reservation-form');
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // In a real app, you'd send this data to a server
+                // For this demo, we just show the confirmation
+                console.log('Form submitted');
+                closeModal();
+                openConfirmModal();
+                form.reset();
+            });
+
+            // --- FAQ Accordion ---
+            const accordions = document.querySelectorAll('.accordion-toggle');
+            accordions.forEach(accordion => {
+                accordion.addEventListener('click', () => {
+                    const content = accordion.nextElementSibling;
+                    const icon = accordion.querySelector('.accordion-icon');
+                    
+                    content.classList.toggle('open');
+                    icon.classList.toggle('open');
+                });
+            });
+
+            // --- Footer Current Year ---
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            
+            // --- Gemini API Call Functions ---
+
+            /**
+             * Fetches data from Gemini API with exponential backoff.
+             */
+            async function fetchWithBackoff(payload, retries = 3, delay = 1000) {
+                try {
+                    const response = await fetch(GEMINI_API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    return await response.json();
+                } catch (error) {
+                    if (retries > 0) {
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        return fetchWithBackoff(payload, retries - 1, delay * 2);
+                    } else {
+                        console.error('Gemini API call failed after retries:', error);
+                        throw error;
+                    }
+                }
+            }
+
+            /**
+             * Parses the Gemini response, extracting text and sources.
+             */
+            function parseGeminiResponse(result) {
+                const candidate = result.candidates?.[0];
+                if (!candidate || !candidate.content?.parts?.[0]?.text) {
+                    throw new Error('Invalid Gemini response structure');
+                }
+                
+                const text = candidate.content.parts[0].text;
+                let sources = [];
+                const groundingMetadata = candidate.groundingMetadata;
+
+                if (groundingMetadata && groundingMetadata.groundingAttributions) {
+                    sources = groundingMetadata.groundingAttributions
+                        .map(attribution => ({
+                            uri: attribution.web?.uri,
+                            title: attribution.web?.title,
+                        }))
+                        .filter(source => source.uri && source.title);
+                }
+                
+                return { text, sources };
+            }
+
+            // --- ✨ Gemini Feature 1: Reservation Assistant ---
+            const geminiRequestBtn = document.getElementById('gemini-request-btn');
+            const requestTextarea = document.getElementById('request');
+            const modalLoadingOverlay = document.getElementById('modal-loading-overlay');
+
+            geminiRequestBtn.addEventListener('click', async () => {
+                const keywords = requestTextarea.value;
+                if (keywords.trim().length < 3) return; // Don't run for empty/short strings
+
+                modalLoadingOverlay.classList.remove('hidden');
+                
+                const systemPrompt = "You are a polite hotel guest assistant. A user has provided keywords for a special request. Rewrite them into a polite, single-paragraph request for the hotel staff. Be friendly and clear.";
+                const userQuery = `Keywords: "${keywords}"`;
+                
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] },
+                };
+
+                try {
+                    const result = await fetchWithBackoff(payload);
+                    const { text } = parseGeminiResponse(result);
+                    requestTextarea.value = text;
+                } catch (error) {
+                    console.error('Gemini request assistant failed:', error);
+                    // You could show a small error message here
+                } finally {
+                    modalLoadingOverlay.classList.add('hidden');
+                }
+            });
+
+            // --- ✨ Gemini Feature 2: Local Attractions Guide ---
+            async function fetchLocalAttractions() {
+                guideDataFetched = true; // Mark as fetched even if it fails, to prevent retries on click
+                guideLoading.classList.remove('hidden');
+                guideError.classList.add('hidden');
+                guideResults.classList.add('hidden');
+
+                const systemPrompt = "You are a local tour guide for Falakata, West Bengal. A guest at Grand View Resort is asking for nearby attractions. Find 3-5 interesting places (parks, temples, markets, historical sites) near 'Madari Road, Falakata, West Bengal 735211'. Provide a short, enticing description for each. You MUST use Google Search to find real places.";
+                const userQuery = "Find 3-5 local attractions near Grand View Resort, Madari Road, Falakata, West Bengal 735211.";
+                
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] },
+                    tools: [GOOGLE_SEARCH_TOOL]
+                };
+
+                try {
+                    const result = await fetchWithBackoff(payload);
+                    const { text, sources } = parseGeminiResponse(result);
+
+                    // We will display the text, and also the sources as links
+                    guideResults.innerHTML = ''; // Clear previous results
+                    
+                    // Add the text description
+                    const description = document.createElement('p');
+                    description.innerHTML = text.replace(/\n/g, '<br>'); // Respect newlines
+                    description.className = 'text-dark/80 mb-6';
+                    guideResults.appendChild(description);
+
+                    // Add sources as links
+                    if (sources.length > 0) {
+                        const sourcesTitle = document.createElement('h4');
+                        sourcesTitle.textContent = 'Learn More:';
+                        sourcesTitle.className = 'text-lg font-bold text-primary mb-2';
+                        guideResults.appendChild(sourcesTitle);
+
+                        const sourcesList = document.createElement('ul');
+                        sourcesList.className = 'list-disc list-inside space-y-2';
+                        sources.forEach(source => {
+                            const item = document.createElement('li');
+                            const link = document.createElement('a');
+                            link.href = source.uri;
+                            link.textContent = source.title;
+                            link.target = '_blank';
+                            link.rel = 'noopener noreferrer';
+                            link.className = 'text-secondary hover:text-accent underline';
+                            item.appendChild(link);
+                            sourcesList.appendChild(item);
+                        });
+                        guideResults.appendChild(sourcesList);
+                    }
+                    
+                    guideResults.classList.remove('hidden');
+
+                } catch (error) {
+                    console.error('Gemini local guide failed:', error);
+                    guideError.classList.remove('hidden');
+                } finally {
+                    guideLoading.classList.add('hidden');
+                }
+            }
+
+            // --- ✨ Gemini Feature 3: Menu Item Explainer ---
+            async function fetchMenuItemDescription(itemName) {
+                menuItemLoading.classList.remove('hidden');
+                menuItemResults.classList.add('hidden');
+                menuItemError.classList.add('hidden');
+
+                const systemPrompt = "You are a food critic and menu writer for a high-end Indian resort. A guest is asking about a menu item. Provide a short (2-3 sentences), appetizing description of this dish. Focus on key ingredients, flavor profile (e.g., spicy, savory, sweet), and what it might pair well with. Do not mention price. Be vivid and appealing.";
+                const userQuery = `Tell me about: ${itemName}`;
+
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: {
+                        parts: [{ text: systemPrompt }]
+                    },
+                };
+
+                try {
+                    const result = await fetchWithBackoff(payload);
+                    const { text } = parseGeminiResponse(result);
+                    
+                    menuItemResults.textContent = text;
+                    menuItemResults.classList.remove('hidden');
+
+                } catch (error) {
+                    console.error('Gemini menu explainer failed:', error);
+                    menuItemError.classList.remove('hidden');
+                } finally {
+                    menuItemLoading.classList.add('hidden');
+                }
+            }
+
+
+            // --- End of DOMContentLoaded ---
+        });
+    </script>
+
+</body>
+</html>
+
